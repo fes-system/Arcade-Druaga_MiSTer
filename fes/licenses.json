@@ -1,0 +1,109 @@
+{
+  "expression": "GPL-3.0-only AND GPL-3.0-or-later",
+  "files": [
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [],
+      "license": "GPL-3.0-only",
+      "path": "Arcade-Druaga.sv"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/druaga_sprite.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/druaga_video.v"
+    },
+    {
+      "basis": "header",
+      "copyright": [],
+      "license": "GPL-3.0-or-later",
+      "path": "rtl/fes_rams.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/fpga_druaga.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/ioctrl.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/ioctrl_0.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/ioctrl_1.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007,19 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/ioctrl_2.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [],
+      "license": "GPL-3.0-only",
+      "path": "rtl/mc6809/mc6809.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2016, Greg Miller"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/mc6809/mc6809i.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/rams.v"
+    },
+    {
+      "basis": "repository: LICENSE",
+      "copyright": [
+        "Copyright (c) 2007 MiSTer-X"
+      ],
+      "license": "GPL-3.0-only",
+      "path": "rtl/wsg.v"
+    }
+  ],
+  "format": 1,
+  "problems": [],
+  "project": "Arcade-Druaga",
+  "root_licence_files": [
+    "LICENSE"
+  ]
+}

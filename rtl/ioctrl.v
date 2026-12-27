@@ -77,7 +77,8 @@ always @ ( posedge CLK ) begin
         pSTKTRG12  <= 0;
         bUpdate    <= 0;
         bIOMode    <= 0;
-        credits    <= 0;
+        // FES: match the blocking credit updates in all three I/O modes.
+        credits    = 0;
     end else begin
         if ( UPDATE & (~bUpdate) ) begin
             if ( mema[4'h8] == 4'h8 || MODEL==SUPERPAC )
